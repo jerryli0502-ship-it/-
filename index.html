@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>＄光 - 点亮孩子们的未来</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 背景装饰元素 -->
+    <div class="background-decorations">
+        <div class="star star-1">⭐</div>
+        <div class="star star-2">✨</div>
+        <div class="star star-3">🌟</div>
+        <div class="light-bulb light-1">💡</div>
+        <div class="light-bulb light-2">🔆</div>
+        <div class="sun">☀️</div>
+        <div class="rainbow">🌈</div>
+    </div>
+
+    <!-- 主要内容区域 -->
+    <div class="container">
+        <!-- 顶部横幅 -->
+        <div class="top-banner">
+            <div class="banner-content">
+                <!-- 左侧：活动信息 -->
+                <div class="banner-left">
+                    <h1 class="main-title">＄光</h1>
+                    <div class="token-ca" onclick="copyCA()" title="点击复制合约地址">0x0eae1b44365e30374462bc071d89fa5e01eb4444</div>
+                    <div class="subtitle">✨ 点亮孩子们的未来 ✨</div>
+                    <p class="mission">通过故事征集活动，为儿童教育注入更多<span class="highlight-light">光</span>的力量</p>
+                    <p class="community">由社区发起，为社区服务 - 真正的公益之光</p>
+                    
+                    <div class="activity-timeline">
+                        <h3>📅 活动时间安排</h3>
+                        <div class="timeline-item">
+                            <strong>giggle的<span class="highlight-light">光</span>主题故事征集活动持续一个月（Oct.20-Nov.20）</strong>
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Nov.3-Nov.7公布第一波大奖</strong> <span class="arrow">←</span>
+                        </div>
+                        <div class="timeline-item">
+                            <strong>Nov.24-Nov.28公布第二波大奖</strong> <span class="arrow">←</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 右侧：图片和说明 -->
+                <div class="banner-right">
+                    <div class="cz-image">
+                        <img src="7.jpg" alt="CZ相关图片" class="cz-photo">
+                    </div>
+                    <div class="cz-description">
+                        <p><strong>Giggle是<span class="highlight-cz">cz亲儿子</span></strong></p>
+                        <p>活动开始这几天giggle的帖子全是关于这个活动的，估计11月会<span class="highlight-cz">全心全意搞这件事</span></p>
+                        <p><span class="highlight-cz">cz极大概率会再次提及</span>，甚至以最近喜欢起名（高手）和share story的风格很有可能也share一个自己的光的story，拿一个特别奖</p>
+                        <p>而该代币是<span class="highlight-cz">此活动相关唯一</span>跑出来的代币（ATH 1.5m），且叙事宏大，有<span class="highlight-cz">长期ip</span>的潜力</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 图片展示区域 -->
+        <div class="images-section">
+            <h2 class="section-title">cz和何一喜欢<span class="highlight-light">光</span>这个意象</h2>
+            <div class="images-container">
+                <div class="image-wrapper">
+                    <img src="1.JPG" alt="CZ相关图片" class="main-image image-1">
+                </div>
+                <div class="image-wrapper">
+                    <img src="9.JPG" alt="何一相关图片" class="main-image image-2">
+                </div>
+            </div>
+        </div>
+
+        <!-- Gigglefund上线部分 -->
+        <div class="gigglefund-section">
+            <h2 class="gigglefund-title">Gigglefund在binance上线了，<span class="highlight-light">光</span>还远吗</h2>
+            <div class="gigglefund-image-wrapper">
+                <img src="31.jpg" alt="Gigglefund上线" class="gigglefund-image">
+            </div>
+        </div>
+
+        <!-- 多图片展示区域 -->
+        <div class="multi-images-section">
+            <h2 class="multi-section-title">Giggle唯独钟爱<span class="highlight-light">光</span>这个主题</h2>
+            <div class="multi-images-container">
+                <!-- 左侧三张动态图片 -->
+                <div class="side-images left-side">
+                    <div class="side-image-wrapper">
+                        <img src="11.jpg" alt="图片11" class="side-image">
+                    </div>
+                    <div class="side-image-wrapper">
+                        <img src="12.jpg" alt="图片12" class="side-image">
+                    </div>
+                    <div class="side-image-wrapper">
+                        <img src="16.jpg" alt="图片16" class="side-image">
+                    </div>
+                </div>
+                
+                <!-- 中间四张静态图片 -->
+                <div class="center-images">
+                    <div class="center-image-wrapper">
+                        <img src="20.jpg" alt="图片20" class="center-image">
+                    </div>
+                    <div class="center-image-wrapper">
+                        <img src="17.jpg" alt="图片17" class="center-image">
+                    </div>
+                    <div class="center-image-wrapper">
+                        <img src="18.jpg" alt="图片18" class="center-image">
+                    </div>
+                    <div class="center-image-wrapper">
+                        <img src="19.jpg" alt="图片19" class="center-image">
+                    </div>
+                </div>
+                
+                <!-- 右侧三张动态图片 -->
+                <div class="side-images right-side">
+                    <div class="side-image-wrapper">
+                        <img src="14.jpg" alt="图片14" class="side-image">
+                    </div>
+                    <div class="side-image-wrapper">
+                        <img src="15.jpg" alt="图片15" class="side-image">
+                    </div>
+                    <div class="side-image-wrapper">
+                        <img src="13.jpg" alt="图片13" class="side-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 四个板块展示区域 -->
+        <div class="four-sections">
+            <h2 class="four-sections-title">源源不断的作品，源源不断的<span class="highlight-light">光</span></h2>
+            <div class="sections-grid">
+                <!-- 第一个板块 -->
+                <div class="section-item">
+                    <div class="section-image-wrapper">
+                        <img src="21.jpg" alt="Mother's Red Scarf" class="section-image">
+                    </div>
+                    <div class="section-caption">
+                        <h3>"Mother's Red Scarf"</h3>
+                        <p>母爱是生命中最耀眼的<span class="highlight-light">光</span></p>
+                    </div>
+                </div>
+
+                <!-- 第二个板块 -->
+                <div class="section-item">
+                    <div class="section-image-wrapper">
+                        <img src="22.jpg" alt="Drilling a Hole for Light" class="section-image">
+                    </div>
+                    <div class="section-caption">
+                        <h3>"Drilling a Hole for Light" (凿壁偷光)</h3>
+                        <p><span class="highlight-light">光</span>，不止眼前，还有远方</p>
+                    </div>
+                </div>
+
+                <!-- 第三个板块 -->
+                <div class="section-item">
+                    <div class="section-image-wrapper">
+                        <img src="23.jpg" alt="Heart Light" class="section-image">
+                    </div>
+                    <div class="section-caption">
+                        <h3>"Heart Light"</h3>
+                        <p>爱是<span class="highlight-light">光</span>之源</p>
+                    </div>
+                </div>
+
+                <!-- 第四个板块 -->
+                <div class="section-item">
+                    <div class="section-image-wrapper">
+                        <img src="24.jpg" alt="Rohan and Priya's Festival of Lights" class="section-image">
+                    </div>
+                    <div class="section-caption">
+                        <h3>"Rohan and Priya's Festival of Lights"</h3>
+                        <p>光明节：传递善良之<span class="highlight-light">光</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 高盈利地址埋伏部分 -->
+        <div class="profit-section">
+            <h2 class="profit-title">高盈利地址都在埋伏，你还在等什么</h2>
+            <div class="profit-images-grid">
+                <div class="profit-image-wrapper">
+                    <img src="32.jpg" alt="高盈利地址1" class="profit-image">
+                </div>
+                <div class="profit-image-wrapper">
+                    <img src="33.jpg" alt="高盈利地址2" class="profit-image">
+                </div>
+                <div class="profit-image-wrapper">
+                    <img src="34.jpg" alt="高盈利地址3" class="profit-image">
+                </div>
+                <div class="profit-image-wrapper">
+                    <img src="35.jpg" alt="高盈利地址4" class="profit-image">
+                </div>
+            </div>
+        </div>
+
+        <!-- 10天行动计划日历 -->
+        <div class="milestone-calendar">
+            <h2 class="milestone-title">10/25–11/3 第一波热，10D周期Milestone</h2>
+            
+            <div class="calendar-grid">
+                <!-- 第一行 -->
+                <div class="calendar-item">
+                    <div class="day-header">
+                        <div class="day-number">D1</div>
+                        <div class="day-logos">
+                            <img src="42.png" alt="Logo" class="day-logo">
+                            <img src="101.png" alt="Logo" class="day-logo">
+                        </div>
+                    </div>
+                    <div class="day-date">10/25</div>
+                    <div class="day-title">启动阶段</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>布局基础设施+明确叙事</p>
+                        <ul>
+                            <li>网站主页及/manifesto</li>
+                            <li>TG群+规则置顶</li>
+                            <li>X账号+Community</li>
+                            <li>建立Contest活动</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-header">
+                        <div class="day-number">D2</div>
+                        <div class="day-logos">
+                            <img src="201.png" alt="Logo" class="day-logo">
+                            <img src="202.jpg" alt="Logo" class="day-logo">
+                            <img src="203.png" alt="Logo" class="day-logo">
+                        </div>
+                    </div>
+                    <div class="day-date">10/26</div>
+                    <div class="day-title">官方联动</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>打通教育链路</p>
+                        <ul>
+                            <li>联系Giggle/GiggleFund</li>
+                            <li>捐赠$light入奖池</li>
+                            <li>媒体约稿第一波</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-header">
+                        <div class="day-number">D3</div>
+                        <div class="day-logos">
+                            <img src="301.png" alt="Logo" class="day-logo">
+                            <img src="302.png" alt="Logo" class="day-logo">
+                            <img src="303.png" alt="Logo" class="day-logo">
+                        </div>
+                    </div>
+                    <div class="day-date">10/27</div>
+                    <div class="day-title">致信cz和何一</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>制造生态共鸣</p>
+                        <ul>
+                            <li>DM币安账号矩阵</li>
+                            <li>致信CZ和何一</li>
+                            <li>联系KOL</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-number">D4</div>
+                    <div class="day-date">10/28</div>
+                    <div class="day-title">社群动员</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>社群出击传播</p>
+                        <ul>
+                            <li>X评论攻势</li>
+                            <li>组建评论军团</li>
+                            <li>TG每日任务</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 第二行 -->
+                <div class="arrow-connector vertical">↓</div>
+
+                <div class="calendar-item">
+                    <div class="day-header">
+                        <div class="day-number">D5</div>
+                        <img src="502.png" alt="Logo" class="day-logo">
+                    </div>
+                    <div class="day-date">10/29</div>
+                    <div class="day-title">媒体扩散</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>资本舆论发声</p>
+                        <ul>
+                            <li>主流媒体发稿</li>
+                            <li>Top持仓沟通</li>
+                            <li>邀请守护人</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-header">
+                        <div class="day-number">D6</div>
+                        <div class="day-logos">
+                            <img src="601.png" alt="Logo" class="day-logo">
+                            <img src="602.png" alt="Logo" class="day-logo">
+                            <img src="603.png" alt="Logo" class="day-logo">
+                        </div>
+                    </div>
+                    <div class="day-date">10/30</div>
+                    <div class="day-title">Creator扩招</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>创作者入场</p>
+                        <ul>
+                            <li>推广大学社群</li>
+                            <li>发布教程</li>
+                            <li>YouTube指南</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-number">D7</div>
+                    <div class="day-date">10/31</div>
+                    <div class="day-title">光之画廊Top10</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>展示好故事</p>
+                        <ul>
+                            <li>公布Top10</li>
+                            <li>链上赞助</li>
+                            <li>精选展示</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-number">D8</div>
+                    <div class="day-date">11/1</div>
+                    <div class="day-title">KOL二轮联动</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>Contest上榜</p>
+                        <ul>
+                            <li>KOL转发</li>
+                            <li>每日感动瞬间</li>
+                            <li>媒体二次采访</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 第三行 -->
+                <div class="arrow-connector vertical">↓</div>
+
+                <div class="calendar-item">
+                    <div class="day-header">
+                        <div class="day-number">D9</div>
+                        <img src="901.png" alt="Logo" class="day-logo">
+                    </div>
+                    <div class="day-date">11/2</div>
+                    <div class="day-title">预热日</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>全线升温</p>
+                        <ul>
+                            <li>公布评审标准</li>
+                            <li>故事精选帖</li>
+                            <li>TG倒计时</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">→</div>
+
+                <div class="calendar-item">
+                    <div class="day-number">D10</div>
+                    <div class="day-date">11/3</div>
+                    <div class="day-title">第一波奖</div>
+                    <div class="day-content">
+                        <p><strong>目标：</strong>兑现奖励</p>
+                        <ul>
+                            <li>公布获奖名单</li>
+                            <li>发放$LIGHT奖励</li>
+                            <li>创作者合作出圈</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部：代币推广和社交媒体 -->
+        <div class="bottom-section">
+            <div class="token-promotion">
+                <h3>💎 光代币 (LIGHT)</h3>
+                <p>支持儿童教育，点亮未来之路</p>
+                
+                <div class="contract-info">
+                    <div class="contract-label">📜 合约地址</div>
+                    <div class="contract-address">
+                        <span id="contract-address">0x0eae1b44365e30374462bc071d89fa5e01eb4444</span>
+                        <button onclick="copyContract()" class="copy-btn">📋</button>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <button class="social-btn twitter" onclick="window.open('https://x.com/i/communities/1981791877658747187', '_blank')">
+                        <img src="101.png" alt="Join X Community" class="social-logo"> Join X Community
+                    </button>
+                    <button class="social-btn twitter" onclick="window.open('https://x.com/lightcoin4kids', '_blank')">
+                        <img src="101.png" alt="X账号" class="social-logo"> X账号
+                    </button>
+                    <button class="social-btn telegram" onclick="window.open('https://t.me/light4kids', '_blank')">
+                        <img src="42.png" alt="Telegram Group" class="social-logo"> Telegram Group
+                    </button>
+                </div>
+            </div>
+
+            <div class="footer-message">
+                <p>❤️ 感谢您支持儿童教育事业！每一个故事都是<span class="highlight-light">光</span>的种子 ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function copyContract() {
+            const contractAddress = document.getElementById('contract-address').textContent;
+            navigator.clipboard.writeText(contractAddress).then(() => {
+                alert('合约地址已复制到剪贴板！');
+            });
+        }
+        
+        function copyCA() {
+            const caAddress = '0x0eae1b44365e30374462bc071d89fa5e01eb4444';
+            navigator.clipboard.writeText(caAddress).then(() => {
+                alert('合约地址已复制到剪贴板！');
+            }).catch(() => {
+                // 如果clipboard API不可用，使用传统方法
+                const textArea = document.createElement('textarea');
+                textArea.value = caAddress;
+                document.body.appendChild(textArea);
+                textArea.select();
+                document.execCommand('copy');
+                document.body.removeChild(textArea);
+                alert('合约地址已复制到剪贴板！');
+            });
+        }
+    </script>
+</body>
+</html>
